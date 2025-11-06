@@ -1,0 +1,14 @@
+<p id="type"></p>
+
+<script>
+    const text = "Learning JavaScript Funtions!";
+    let i = 0;
+    function typeWriter() {
+        if (i < text.length) {
+            document.getElementById("type").innerText += text.charAt(i);
+            i++;
+            setTimeout(typeWriter, 100);
+        }
+    }
+    typeWriter();
+</script>

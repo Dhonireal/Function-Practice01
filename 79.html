@@ -1,0 +1,17 @@
+<input id="num1"><input id="num2">
+<button onclick="add()">+</button>
+<button onclick="sub()">-</button>
+<p id="res"></p>
+
+<script>
+    function add() {
+        const a = +document.getElementById("num1").value;
+        const b = +document.getElementById("num2").value;
+        document.getElementById("res").innerText = a + b;
+    }
+    function sub() {
+        const a = +document.getElementById("num1").value;
+        const b = +document.getElementById("num2").value;
+        document.getElementById("res").innerText = a - b;
+    }
+</script>

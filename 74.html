@@ -1,0 +1,10 @@
+<p id="quote"></p>
+<button onclick="generateQuote()">New Quote</button>
+
+<script>
+    const quotes = ["Never give up", "Keep learing", "Code hard"];
+    function generateQuote() {
+        const random = Math.floor(Math.random() * quotes.length);
+        document.getElementById("quote").innerText = quotes[random];
+    }
+</script>

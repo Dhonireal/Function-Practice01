@@ -1,0 +1,9 @@
+<img id="img" src="image1.jpg" width="200">
+<button onclick="swap()">Change Image</button>
+
+<script>
+function swap() {
+  const img = document.getElementById("img");
+  img.src = img.src.includes("image1") ? "image2.jpg" : "image1.jpg";
+}
+</script>

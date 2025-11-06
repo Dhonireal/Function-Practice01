@@ -1,0 +1,8 @@
+<input type="text" onkeydown="keypressed(event)">
+<p id="log"></p>
+
+<script>
+    function keypressed(e) {
+        document.getElementById("log").innerText = "key: " + e.key;
+    }
+</script>

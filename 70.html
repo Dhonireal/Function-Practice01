@@ -1,0 +1,15 @@
+<p id="p">Sample text</p>
+<button onclick="bigger()">+</button>
+<button onclick="smaller()">-</button>
+
+<script>
+    let size = 16;
+    function bigger() {
+        size += 2;
+        document.getElementById("p").style.fontSize = size + "px";
+    }
+    function smaller() {
+        size -= 2;
+        document.getElementById("p").style.fontSize = size + "px";
+    }
+</script>

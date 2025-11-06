@@ -1,0 +1,9 @@
+<input type="password" id="pass">
+<button onclick="showPass()">Show/Hide</button>
+
+<script>
+    function showPass() {
+        const p = document.getElementById("pass");
+        p.type = p.type === "password" ? "text": "password";
+    }
+</script>

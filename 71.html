@@ -1,0 +1,9 @@
+<input type="color" id="picker">
+<button onclick="applyColor()">Apply</button>
+
+<script>
+    function applyColor() {
+        const color = document.getElementById("picker").value;
+        document.body.style.backgroundColor = color;
+    }
+</script>

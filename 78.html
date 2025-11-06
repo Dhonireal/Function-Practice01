@@ -1,0 +1,14 @@
+<input type="text" id="search" onkeyup="filterList()">
+<ul id="list">
+  <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li>
+</ul>
+
+<script>
+function filterList() {
+  const query = document.getElementById("search").value.toLowerCase();
+  const items = document.querySelectorAll("#list li");
+  items.forEach(li => {
+    li.style.display = li.textContent.toLowerCase().includes(query) ? "block" : "none";
+  });
+}
+</script>

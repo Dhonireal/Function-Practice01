@@ -1,0 +1,15 @@
+<button onclick="increase()">+</button>
+<button onclick="decrease()">-</button>
+<p id="count">0</p>
+
+<script>
+    let num = 0;
+    function increase() {
+        num++;
+        document.getElementById("count").innerText = num;
+    }
+    function decrease() {
+        num--;
+        document.getElementById("count").interText = num;
+    }
+</script>

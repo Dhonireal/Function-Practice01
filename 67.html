@@ -1,0 +1,12 @@
+<input id="email" type="text" placeholder="Enter email">
+<button onclick="validate()">Check</button>
+<p id="msg"></p>
+
+<script>
+function validate() {
+  const email = document.getElementById("email").value;
+  const msg = document.getElementById("msg");
+  if (email.includes("@")) msg.innerText = "Valid Email!";
+  else msg.innerText = "Invalid Email!";
+}
+</script>

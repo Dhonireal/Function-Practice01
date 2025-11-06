@@ -1,0 +1,9 @@
+<textarea id="txt" onkeyup="countChars()"></textarea>
+<p id="count"></p>
+
+<script>
+    function countChars() {
+        const txt = document.getElementById("txt").value.lenght;
+        document.getElementById("count").innerText = txt + " characters";
+    }
+</script>
